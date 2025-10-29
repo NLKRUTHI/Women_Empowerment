@@ -1,0 +1,54 @@
+<div>
+    <h2>Add Emergency Contacts</h2>
+    <input type="text" id="contact1" placeholder="Contact 1">
+    <input type="text" id="contact2" placeholder="Contact 2">
+    <button onclick="saveContacts()">Save Contacts</button>
+</div>
+
+<div>
+    <button id="sosButton" onclick="sendSOS()">SOS</button>
+</div>
+
+<script>
+    let contacts = [];
+
+    function saveContacts() {
+        const contact1 = document.getElementById("contact1").value;
+        const contact2 = document.getElementById("contact2").value;
+        contacts = [contact1, contact2];  // You can add more contacts
+        alert("Contacts saved!");
+    }
+
+    function sendSOS() {
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition((position) => {
+                const lat = position.coords.latitude;
+                const lon = position.coords.longitude;
+                const message = `Emergency! Here's my location: https://www.google.com/maps?q=${lat},${lon}`;
+
+                // Send message to all contacts
+                contacts.forEach(contact => {
+                    sendMessage(contact, message);
+                });
+
+                alert("SOS message sent with your location!");
+            });
+        } else {
+            alert("Geolocation is not supported by this browser.");
+        }
+    }
+
+    function sendMessage(contact, message) {
+        // You will need a backend API to send SMS, here's an example of sending a POST request to your server
+        fetch('YOUR_BACKEND_API_ENDPOINT', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ contact, message }),
+        })
+        .then(response => response.json())
+        .then(data => console.log('Success:', data))
+        .catch((error) => console.error('Error:', error));
+    }
+</script>

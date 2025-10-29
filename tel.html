@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women's Safety and Empowerment</title>
+    <style>
+        /* Your existing CSS styles */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #a47575;
+            scroll-behavior: smooth;
+        }
+        .entry-page {
+            background: url('saftey1.png') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .entry-page a {
+            color: white;
+            background-color: #a58b9b;
+            padding: 0.7rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        nav {
+            background: #a48989;
+            color: white;
+            padding: 1px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 90%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+        nav .logo {
+            display: flex;
+            align-items: center;
+        }
+        nav .logo img {
+            height: 50px; 
+            width: 50px; 
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1px;
+            cursor: pointer;
+            position: relative;
+        }
+        nav .dropdown {
+            display: none;
+            position: absolute;
+            background-color: #c26f9f;
+            top: 100%;
+            left: 0;
+            flex-direction: column;
+            min-width: 200px;
+            z-index: 1;
+        }
+        nav .dropdown a {
+            padding: 1px;
+            border-top: 1px solid #7c5757;
+            margin: 0;
+        }
+        nav .dropdown a:hover {
+            background-color: #7c5757;
+        }
+        nav .dropdown-container {
+            position: relative;
+        }
+        nav .dropdown-container:hover .dropdown {
+            display: flex;
+        }
+        .container {
+            padding: 1rem;
+            padding-top: 1rem; 
+            width: 100%;
+            height: auto;
+        }
+        .section {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+        }
+        .section h2 {
+            margin-bottom: 1rem;
+        }
+        .info {
+            margin-top: 1rem;
+        }
+        .info p {
+            margin: 0.5rem 0;
+        }
+        .home-section {
+            background: url('saftey3.png') no-repeat center center;
+            background-size: cover;
+            color: rgb(171, 131, 131);
+            padding: 4rem;
+        }
+        .home-section .info {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 6rem;
+            border-radius: 20px;
+        }
+        .safety-section{
+            background: url('saftey5.png') no-repeat center center;
+            background-size: cover;
+            color:#FFDAB9;
+            padding: 4rem;
+            position: relative;
+            text-shadow: 1px 1px 2px rgba(161, 96, 96, 0.7); 
+            font-weight: bold;
+        }
+        .safety-section .info1 {
+            background: #D3D3D3;
+            padding: 6rem;
+            border-radius: 20px;
+        }
+        .safety-section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .safety-section ul li {
+            margin-bottom: 1rem;
+        }
+        .emergency-contacts-section {
+            background: rgba(255, 255, 255, 0.8);
+            padding: 2rem;
+            border-radius: 10px;
+        }
+        .emergency-contacts-section h1 {
+            margin-bottom: 1rem;
+        }
+        .emergency-contacts-section a {
+            color: #a58b9b;
+            text-decoration: none;
+        }
+        .emergency-contacts-section a:hover {
+            text-decoration: underline;
+        }
+        .emergency-contacts-section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .emergency-contacts-section ul li {
+            margin-bottom: 1rem;
+        }
+        #emergency-contact-form {
+            margin-top: 2rem;
+        }
+        #emergency-contact-form label {
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+        #emergency-contact-form input {
+            width: 100%;
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        #emergency-contact-form button {
+            background-color: #a58b9b;
+            color: white;
+            padding: 0.7rem 2rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        #emergency-contact-form button:hover {
+            background-color: #7c5757;
+        }
+        .self-defense-section {
+            background: rgba(255, 255, 255, 0.8);
+            padding: 2rem;
+            border-radius: 10px;
+        }
+        .self-defense-section h1 {
+            margin-bottom: 1rem;
+        }
+        .self-defense-section p {
+            margin-bottom: 1rem;
+        }
+        .self-defense-section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .self-defense-section ul li {
+            margin-bottom: 1rem;
+        }
+        .resource {
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border-left: 4px solid #c2a05c;
+        }
+        .resource h1 {
+            margin-top: 0;
+            color: #333;
+        }
+        .emergency-contacts-section {
+            background-size: cover;
+            color:#ddac80;
+            padding: 4rem;
+            position: relative;
+            text-shadow: 1px 1px 2px rgba(161, 96, 96, 0.7); 
+            font-weight: bold;
+        }
+        .emergency-contacts-section .info1 {
+            background: #D3D3D3;
+            padding: 6rem;
+            border-radius: 20px;
+        }
+        @keyframes slide {
+            0% {
+                width: 0;
+                opacity: 0;
+            }
+            50% {
+                width: 50%;
+                opacity: 1;
+            }
+            100% {
+                width: 100%;
+                opacity: 1;
+            }
+        }
+        hr.slide {
+            border: 0;
+            height: 2px;
+            background-color: #a58b9b;
+            animation: slide 2s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="entry-page" id="entry-page">
+        <h1>Welcome to Our Website!</h1>
+        <p>We are glad to have you here. Explore our services and features.</p>
+    </div>
+    <nav id="nav">
+        <div class="logo">
+            <a href="#entry-page">
+                <img src="crlogo.png" alt="Website Logo">
+            </a>
+        </div>
+        <div class="dropdown-container">
+            <a href="#Home">Home</a>
+            <div class="dropdown">
+                <a href="#home">Home</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#personal-safety">Safety</a>
+            <div class="dropdown">
+                <a href="#personal-safety">Personal Safety Tips</a>
+                <a href="#emergency-contacts">Emergency Contacts</a>
+                <a href="#self-defense">Self-defense Techniques</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="Health Services.html">Services</a>
+            <div class="dropdown">
+                <a href="health1.html">Health Services</a>
+                <a href="legal.html">Legal Assistance</a>
+                <a href="form.html">Community Support</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#health-wellness">Category</a>
+            <div class="dropdown">
+                <a href="education.html">Education and Career</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="contact.html">Contact</a>
+            <div class="dropdown">
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="home-section">
+            <div class="info">
+                <h1>Welcome to Our Website!</h1>
+                <p>Explore our services and features tailored for your needs.</p>
+            </div>
+        </div>
+        <div class="safety-section" id="personal-safety">
+            <div class="info1">
+                <h1>Personal Safety Tips</h1>
+                <ul>
+                    <li>Stay aware of your surroundings.</li>
+                    <li>Keep your phone charged and accessible.</li>
+                    <li>Have a plan for emergencies.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="emergency-contacts-section" id="emergency-contacts">
+            <h1>Emergency Contacts</h1>
+            <ul>
+                <li><a href="tel:+1234567890">Police: +1 (234) 567-890</a></li>
+                <li><a href="tel:+0987654321">Fire Department: +0 (987) 654-321</a></li>
+                <li><a href="tel:+1122334455">Ambulance: +1 (122) 334-455</a></li>
+            </ul>
+            <form id="emergency-contact-form">
+                <label for="contact-number">Enter your emergency contact number:</label>
+                <input type="tel" id="contact-number" name="contact-number" placeholder="Enter phone number" required>
+                <button type="submit">Add Contact</button>
+            </form>
+            <P><small></small></P>
+        </div>
+        <div class="self-defense-section" id="self-defense">
+            <h1>Self-defense Techniques</h1>
+            <p>Learn various self-defense techniques to protect yourself in different situations.</p>
+            <ul>
+                <li>Learn basic self-defense moves.</li>
+                <li>Understand how to escape from holds.</li>
+                <li>Practice situational awareness.</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

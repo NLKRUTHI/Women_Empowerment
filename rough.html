@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women's Safety and Empowerment</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #a47575;
+            scroll-behavior: smooth; /* Smooth scrolling */
+        }
+        .entry-page {
+            background: url('saftey1.png') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .entry-page a {
+            color: white;
+            background-color: #a58b9b;
+            padding: 0.7rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        nav {
+            background: #a48989;
+            color: white;
+            padding: 1px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 90%;
+            top: 0;
+            left: 0;
+            z-index: 1000; /* Ensures the nav bar is on top */
+        }
+        nav .logo {
+            display: flex;
+            align-items: center;
+        }
+        nav .logo img {
+            height: 50px; 
+            width: 50px; 
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1px;
+            cursor: pointer;
+            position: relative;
+        }
+        nav .dropdown {
+            display: none;
+            position: absolute;
+            background-color: #c26f9f;
+            top: 100%;
+            left: 0;
+            flex-direction: column;
+            min-width: 200px;
+            z-index: 1;
+        }
+        nav .dropdown a {
+            padding: 1px;
+            border-top: 1px solid #7c5757;
+            margin: 0;
+        }
+        nav .dropdown a:hover {
+            background-color: #7c5757;
+        }
+        nav .dropdown-container {
+            position: relative;
+        }
+        nav .dropdown-container:hover .dropdown {
+            display: flex;
+        }
+        .container {
+            padding: 1rem;
+            padding-top: 1rem; 
+            width: 100%;
+            height: auto;
+        }
+        .section {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.8); /* Light background for readability */
+            border-radius: 10px;
+        }
+        .section h2 {
+            margin-bottom: 1rem;
+        }
+        .info {
+            margin-top: 1rem;
+        }
+        .info p {
+            margin: 0.5rem 0;
+        }
+        .home-section {
+            background: url('saftey3.png') no-repeat center center;
+            background-size: cover;
+            color: rgb(171, 131, 131);
+            padding: 4rem; /* Extra padding to ensure content visibility */
+        }
+        .home-section .info {
+            background: rgba(0, 0, 0, 0.5); /* Semi-transparent background for text */
+            padding: 6rem;
+            border-radius: 20px;
+        }
+        .safety-section{
+            background: url('saftey5.png') no-repeat center center;
+            background-size: cover;
+            color:#FFDAB9;
+            padding: 4rem;
+            position: relative;
+            text-shadow: 1px 1px 2px rgba(161, 96, 96, 0.7); 
+            font-weight: bold;
+        }
+        .saftey-section .info1 {
+            background: #D3D3D3; /* Semi-transparent background for text */
+            padding: 6rem;
+            border-radius: 20px;
+            
+        }
+        .safety-section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .safety-section ul li {
+            margin-bottom: 1rem;
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="entry-page" id="entry-page">
+        <h1>Welcome to Our Website!</h1>
+        <p>We are glad to have you here. Explore our services and features.</p>
+    </div>
+    <nav id="nav">
+        <div class="logo">
+            <a href="#entry-page">
+                <img src="wersafelogo3.png" alt="Website Logo"> <!-- Replace 'logo.png' with your logo file -->
+            </a>
+        </div>
+        <div class="dropdown-container">
+            <a href="#Home">Home</a>
+            <div class="dropdown">
+                <a href="#home">Home</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#personal-safety">Safety</a>
+            <div class="dropdown">
+                <a href="#personal-safety">Personal Safety Tips</a>
+                <a href="#emergency-contacts">Emergency Contacts</a>
+                <a href="#self-defense">Self-defense Techniques</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#health-services">Services</a>
+            <div class="dropdown">
+                <a href="#health-services">Health Services</a>
+                <a href="#legal-assistance">Legal Assistance</a>
+                <a href="#community-support">Community Support</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#health-wellness">Category</a>
+            <div class="dropdown">
+                <a href="#health-wellness">Health & Wellness</a>
+                <a href="#education">Education</a>
+                <a href="#career">Career</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#about">About Us</a>
+            <div class="dropdown">
+                <a href="#about">Our Mission</a>
+                <a href="#about">Our Vision</a>
+                <a href="#about">Our Team</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#contact">Contact Us</a>
+            <div class="dropdown">
+                <a href="#contact">Contact Form</a>
+                <a href="#contact">Email Us</a>
+                <a href="#contact">Call Us</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#emergency-procedures">Emergency</a>
+            <div class="dropdown">
+                <a href="#emergency-procedures">Emergency Procedures</a>
+                <a href="#important-numbers">Important Numbers</a>
+                <a href="#first-aid-tips">First Aid Tips</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#order-tracking">Track</a>
+            <div class="dropdown">
+                <a href="#order-tracking">Order Tracking</a>
+                <a href="#service-requests">Service Requests</a>
+                <a href="#appointment-schedules">Appointment Schedules</a>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="container">
+        <div class="section home-section" id="home">
+            <h2>Women's Safety and Empowerment</h2>
+            <div class="info">
+                <p>Women's safety is crucial for a secure and equitable society. It encompasses personal safety measures, awareness, and empowerment strategies. Empowering women involves educating them about their rights and providing resources to protect themselves from various threats.</p>
+                <p>Our platform offers essential safety tips, emergency contact information, and self-defense techniques to help women stay safe and confident. Additionally, we provide knowledge on safety protocols and access to resources that support women's empowerment and well-being.</p>
+                <p>Stay informed, stay safe, and empower yourself with the knowledge and tools to navigate the world confidently.</p>
+                <p>We also provide access to community support groups, where women can connect with others for advice and encouragement. Explore our resources and take proactive steps towards ensuring your safety and empowerment.</p>
+            </div>
+        </div>
+        
+        <!-- Personal Safety Tips Section -->
+        <div class="section safety-section" id="personal-safety">
+            <h2>Personal Safety Tips</h2>
+            <div class="info1">
+                <ul>
+                    <li>Always stay alert and be conscious of the environment you are in. Avoid distractions like looking at your phone while walking.</li>
+                    <li>Stay in Well-Lit and Populated Areas</li>
+                    <li>Have emergency contacts and local emergency numbers saved on your phone for quick access.</li>
+                    <li>Download and use personal safety apps that can alert friends and family or emergency services if you are in danger.</li>
+                    <li>Ensure that doors and windows are locked properly. Consider installing a security system or motion-sensor lights.</li>
+                    <li>Carry items like pepper spray, a personal alarm, or a whistle that can be used to alert others in case of danger.</li>
+                    <li>Learning basic self-defense techniques can help you protect yourself in case of an attack.</li>
+                    <li>If you are using public transportation, try to sit near the driver or other passengers. Avoid isolated or empty train cars and bus stops.</li>
+                    <li>Share your location with a trusted friend or family member using your smartphone’s location-sharing features when going out alone.</li>
+                    <li>If you are out at a social event, keep an eye on your drink and don’t accept drinks from strangers. Stay aware of your surroundings.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

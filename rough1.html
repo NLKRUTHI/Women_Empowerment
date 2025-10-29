@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Women's Safety and Empowerment</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #a47575;
+            scroll-behavior: smooth; /* Smooth scrolling */
+        }
+        .entry-page {
+            background: url('saftey1.png') no-repeat center center;
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .entry-page a {
+            color: white;
+            background-color: #a58b9b;
+            padding: 0.7rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        nav {
+            background: #a48989;
+            color: white;
+            padding: 1px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 90%;
+            top: 0;
+            left: 0;
+            z-index: 1000; /* Ensures the nav bar is on top */
+        }
+        nav .logo {
+            display: flex;
+            align-items: center;
+        }
+        nav .logo img {
+            height: 50px; 
+            width: 50px; 
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 1px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1px;
+            cursor: pointer;
+            position: relative;
+        }
+        nav .dropdown {
+            display: none;
+            position: absolute;
+            background-color: #c26f9f;
+            top: 100%;
+            left: 0;
+            flex-direction: column;
+            min-width: 200px;
+            z-index: 1;
+        }
+        nav .dropdown a {
+            padding: 1px;
+            border-top: 1px solid #7c5757;
+            margin: 0;
+        }
+        nav .dropdown a:hover {
+            background-color: #7c5757;
+        }
+        nav .dropdown-container {
+            position: relative;
+        }
+        nav .dropdown-container:hover .dropdown {
+            display: flex;
+        }
+        .container {
+            padding: 1rem;
+            padding-top: 1rem; 
+            width: 100%;
+            height: auto;
+        }
+        .section {
+            margin-bottom: 2rem;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.8); /* Light background for readability */
+            border-radius: 10px;
+        }
+        .section h2 {
+            margin-bottom: 1rem;
+        }
+        .info {
+            margin-top: 1rem;
+        }
+        .info p {
+            margin: 0.5rem 0;
+        }
+        .home-section {
+            background: url('saftey3.png') no-repeat center center;
+            background-size: cover;
+            color: rgb(171, 131, 131);
+            padding: 4rem; /* Extra padding to ensure content visibility */
+        }
+        .home-section .info {
+            background: rgba(0, 0, 0, 0.5); /* Semi-transparent background for text */
+            padding: 6rem;
+            border-radius: 20px;
+        }
+        .safety-section{
+            background: url('saftey5.png') no-repeat center center;
+            background-size: cover;
+            color:#FFDAB9;
+            padding: 4rem;
+            position: relative;
+            text-shadow: 1px 1px 2px rgba(161, 96, 96, 0.7); 
+            font-weight: bold;
+        }
+        .saftey-section .info1 {
+            background: #D3D3D3; /* Semi-transparent background for text */
+            padding: 6rem;
+            border-radius: 20px;
+            
+        }
+        .safety-section ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .safety-section ul li {
+            margin-bottom: 1rem;
+        }
+        .emergency-contacts-section {
+    background: rgba(255, 255, 255, 0.8); /* Light background for readability */
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.emergency-contacts-section h1 {
+    margin-bottom: 1rem;
+}
+
+.emergency-contacts-section a {
+    color: #a58b9b; /* Match this color with your design */
+    text-decoration: none; /* Remove underline from links */
+}
+
+.emergency-contacts-section a:hover {
+    text-decoration: underline; /* Underline on hover for better user experience */
+}
+
+.emergency-contacts-section ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.emergency-contacts-section ul li {
+    margin-bottom: 1rem;
+}
+
+#emergency-contact-form {
+    margin-top: 2rem;
+}
+
+#emergency-contact-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+#emergency-contact-form input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#emergency-contact-form button {
+    background-color: #a58b9b;
+    color: white;
+    padding: 0.7rem 2rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#emergency-contact-form button:hover {
+    background-color: #7c5757;
+}
+
+.self-defense-section {
+    background: rgba(255, 255, 255, 0.8); /* Light background for readability */
+    padding: 2rem;
+    border-radius: 10px;
+}
+
+.self-defense-section h1 {
+    margin-bottom: 1rem;
+}
+
+.self-defense-section p {
+    margin-bottom: 1rem;
+}
+
+.self-defense-section ul {
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.self-defense-section ul li {
+    margin-bottom: 1rem;
+}
+
+.resource {
+            margin-bottom: 20px;
+            padding: 10px;
+            background-color: #f0f0f0;
+            border-left: 4px solid #c2a05c;
+        }
+
+        .resource h1 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .emergency-contacts-section{
+           
+            background-size: cover;
+            color:#ddac80;
+            padding: 4rem;
+            position: relative;
+            text-shadow: 1px 1px 2px rgba(161, 96, 96, 0.7); 
+            font-weight: bold;
+        }
+
+        .emergency-contacts-section .info1 {
+            background: #D3D3D3; /* Semi-transparent background for text */
+            padding: 6rem;
+            border-radius: 20px;
+            
+        }
+        @keyframes slide {
+            0% {
+                width: 0;
+                opacity: 0;
+            }
+            50% {
+                width: 50%;
+                opacity: 1;
+            }
+            100% {
+                width: 100%;
+                opacity: 1;
+            }
+        }
+        hr.slide {
+            border: 0;
+            height: 2px;
+            background-color: #a58b9b;
+            animation: slide 2s infinite;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="entry-page" id="entry-page">
+        <center>
+            <header>
+              <h1 style="color:pink;">Welcome to Our Website!....Women <span class="about-me"></span></h1>
+            </header>
+          </center>
+        <p>We are glad to have you here. Explore our services and features.</p>
+    </div>
+    <nav id="nav">
+        <div class="logo">
+            <a href="#entry-page">
+                <img src="crlogo.png" alt="Website Logo"> <!-- Replace 'logo.png' with your logo file -->
+            </a>
+        </div>
+        <div class="dropdown-container">
+            <a href="#Home">Home</a>
+            <div class="dropdown">
+                <a href="#home">Home</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#personal-safety">Safety</a>
+            <div class="dropdown">
+                <a href="#personal-safety">Personal Safety Tips</a>
+                <a href="#emergency-contacts">Emergency Contacts</a>
+                <a href="#self-defense">Self-defense Techniques</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="Health Services.html">Services</a>
+            <div class="dropdown">
+                <a href="h2.html">Health Services</a>
+        
+                <a href="legal.html">Legal Assistance</a>
+                <a href="form.html">Community Support</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#health-wellness">Category</a>
+            <div class="dropdown">
+                
+                <a href="education.html">Education and Career</a>
+                
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#about">About Us</a>
+            <div class="dropdown">
+                <a href="vision.html">Our Vision and Mission</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#contact">Contact Us</a>
+            <div class="dropdown">
+                <a href="contact.html">Contact Form</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#emergency-procedures">Emergency</a>
+            <div class="dropdown">
+                <a href="emerg.html">Emergency Procedures</a>
+                
+                <a href="emerg.html">First Aid Tips</a>
+            </div>
+        </div>
+        <div class="dropdown-container">
+            <a href="#order-tracking">Track</a>
+            <div class="dropdown">
+                <a href="track.html">Tracking</a>
+               
+            </div>
+        </div>
+    </nav>
+   
+    <hr class="slide">
+    <div class="container">
+        <div class="section home-section" id="home">
+       <center>    <h1>Women's Safety and Empowerment</h1>   </center> 
+            <div class="info">
+                <p>Women's safety is crucial for a secure and equitable society. It encompasses personal safety measures, awareness, and empowerment strategies. Empowering women involves educating them about their rights and providing resources to protect themselves from various threats.</p>
+                <p>Our platform offers essential safety tips, emergency contact information, and self-defense techniques to help women stay safe and confident. Additionally, we provide knowledge on safety protocols and access to resources that support women's empowerment and well-being.</p>
+                <p>Stay informed, stay safe, and empower yourself with the knowledge and tools to navigate the world confidently.</p>
+                <p>We also provide access to community support groups, where women can connect with others for advice and encouragement. Explore our resources and take proactive steps towards ensuring your safety and empowerment.</p>
+            </div>
+        </div>
+        <hr class="slide">
+        <!-- Personal Safety Tips Section -->
+        <div class="section safety-section" id="personal-safety">
+       <center>    <h1>Personal Safety Tips</h1></center> 
+            <div class="info1">
+                <ul>
+                    <li>Always stay alert and be conscious of the environment you are in. Avoid distractions like looking at your phone while walking.</li>
+                    <li>Stay in Well-Lit and Populated Areas</li>
+                    <li>Have emergency contacts and local emergency numbers saved on your phone for quick access.</li>
+                    <li>Download and use personal safety apps that can alert friends and family or emergency services if you are in danger.</li>
+                    <li>Ensure that doors and windows are locked properly. Consider installing a security system or motion-sensor lights.</li>
+                    <li>Carry items like pepper spray, a personal alarm, or a whistle that can be used to alert others in case of danger.</li>
+                    <li>Learning basic self-defense techniques can help you protect yourself in case of an attack.</li>
+                    <li>If you are using public transportation, try to sit near the driver or other passengers. Avoid isolated or empty train cars and bus stops.</li>
+                    <li>Share your location with a trusted friend or family member using your smartphone’s location-sharing features when going out alone.</li>
+                    <li>If you are out at a social event, keep an eye on your drink and don’t accept drinks from strangers. Stay aware of your surroundings.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <hr class="slide">
+ <!-- Emergency Contacts Section -->
+<div class="section emergency-contacts-section" id="emergency-contacts">
+  <center> <h1>Emergency Contacts for Women's Safety</h1></center> 
+    <div class="info">
+        <ul id="emergency-contact-list">
+            <li><strong>National Domestic Violence Hotline:</strong> <a href="tel:+18007997233">1-800-799-7233</a></li>
+            <li><strong>Local Women's Shelter:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+            <li><strong>Sexual Assault Hotline:</strong> <a href="tel:+18006546722">1-800-656-4673</a></li>
+            <li><strong>Local Crisis Center:</strong> <a href="tel:+1987654321">+1 (987) 654-321</a></li>
+            <li><strong>Domestic Violence Advocacy Group:</strong> <a href="tel:+12223334444">+1 (222) 333-4444</a></li>
+            <li><strong>Emergency Services:</strong> <a href="tel:911">Call Us: 911</a></li>
+        </ul>
+        <h3>Add Your Own Emergency Contact</h3>
+        <form id="emergency-contact-form">
+            <label for="contact-name">Contact Name:</label>
+            <input type="text" id="contact-name" name="contact-name" required>
+            <br>
+            <label for="contact-number">Contact Number:</label>
+            <input type="tel" id="contact-number" name="contact-number" required>
+            <br>
+            <button type="submit">Add Contact</button>
+        </form>
+    </div>
+</div>
+<hr class="slide">
+<!-- Self-Defense Techniques Section -->
+<div class="section self-defense-section" id="self-defense">
+  <center> <h1>Self-Defense Techniques for Women</h1> </center> 
+    <div class="info">
+        <p>Knowing self-defense techniques can empower women to protect themselves in dangerous situations. Here are some basic techniques everyone should know:</p>
+        <ul id="techniques-list">
+            <li>
+                <strong>Heel Palm Strike:</strong>
+                <p>This move can cause damage to the nose or throat. Bring your hand up with your elbow bent, and thrust your palm into the target.</p>
+                <a href="https://youtu.be/iyJBzVDr3ps?si=WTbPsNq-es7yssQD" target="_blank">Watch Video</a>
+            </li>
+            
+            <li>
+                <strong>Elbow Strike:</strong>
+                <p>If an attacker is close to you, use your elbow to strike their jaw, chin, or temple. It's a powerful strike that can incapacitate your attacker.</p>
+                <a href="https://youtu.be/nLtPO6EjDX0?si=GrBdTrlr_Nik4pZO" target="_blank">Watch Video</a>
+            </li>
+            <li>
+                <strong>Escape from a Wrist Hold:</strong>
+                <p>If someone grabs your wrist, twist your arm to the side of the thumb to break the grip. This technique leverages the natural weakness of the thumb's grip.</p>
+                <a href="https://youtu.be/sY-P5GBwggU?si=rhTww81nyVydFe7t" target="_blank">Watch Video</a>
+            </li>
+            <li>
+                <strong>Bear Hug Escape:</strong>
+                <p>If grabbed from behind, drop your weight and use your elbows to strike back to the attacker's ribs or stomach. Stomp on their feet and use a heel strike to their groin if possible.</p>
+                <a href="https://youtu.be/DlYxxuK5MLg?si=puCNS1e9jGWsDQqy" target="_blank">Watch Video</a>
+            </li>
+        </ul>
+       
+        <section id="videos" class="resource">
+      <center>      <h2>Self-Defense Classes and Tutorials</h2> </center>
+            <p>Enrolling in a self-defense class can provide you with hands-on training and confidence. Here are some recommended resources:</p>
+            <ul>
+                <li><a href="https://www.udemy.com/course/self-defense-for-women/" target="_blank">Udemy: Self-Defense for Women</a></li>
+                <li><a href="https://alison.com/tag/self-defense" target="_blank">alison:Master Self-Defense: Online Courses</a></li>
+                <li><a href="https://kravmagaselfdefensebengaluru.in/" target="_blank">Krav Maga Worldwide: Women's Self-Defense Classes</a></li>
+        </section>
+    </div>
+</div>
+
+
+</div>
+<hr class="slide">
+<script>
+    document.getElementById('emergency-contact-form').addEventListener('submit', function(e) {
+    e.preventDefault(); // Prevent the form from submitting the traditional way
+
+    // Get the input values
+    const contactName = document.getElementById('contact-name').value;
+    const contactNumber = document.getElementById('contact-number').value;
+
+    // Create a new list item
+    const li = document.createElement('li');
+    li.innerHTML = `<strong>${contactName}:</strong> <a href="tel:${contactNumber}">${contactNumber}</a>`;
+
+    // Add the new list item to the contact list
+    document.getElementById('emergency-contact-list').appendChild(li);
+
+    // Clear the form inputs
+    document.getElementById('contact-name').value = '';
+    document.getElementById('contact-number').value = '';
+});
+function change(){
+        const about = ["Saftey","Empowerment"];
+        const typingSpeed=100;
+        const eraseSpeed=50;
+        const pauseTime=1500;
+        const aboutMe=document.querySelector('.about-me');
+        let textIndex=0;
+        let charIndex=0;
+        let isDeleting=false;
+        function type(){
+          const currentText=about[textIndex];
+          if(!isDeleting&&charIndex<currentText.length){
+            aboutMe.textContent+=currentText[charIndex];
+            charIndex++;
+            setTimeout(type,typingSpeed);
+          }
+          else if(isDeleting&&charIndex>0){
+              aboutMe.textContent=currentText.substring(0,charIndex-1);
+              charIndex--;
+              setTimeout(type,eraseSpeed);
+            }
+          else{
+            isDeleting=!isDeleting;
+            if(isDeleting){
+              textIndex=(textIndex+1)%about.length;
+            }
+            setTimeout(type,pauseTime);
+          }
+        }
+        type();
+      }
+      change();
+
+
+</script>
+</body>
+</html>

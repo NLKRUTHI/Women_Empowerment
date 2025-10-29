@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maternity Care</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            color: #4c4c4c;
+            line-height: 1.7;
+            background-color: #f5f5f5;
+        }
+
+        /* Navbar */
+        .navbar {
+            margin-bottom: 30px;
+            background-color: #3d3d3d;
+        }
+
+        /* Section Titles */
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #714b4f;
+            letter-spacing: 1px;
+            margin-bottom: 1.5rem;
+            cursor: pointer;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .section-title:hover {
+            color: #d0b3b5;
+        }
+
+        /* Add an icon next to the section title to indicate it's clickable */
+        .section-title::after {
+            content: '\25BC'; /* Down arrow */
+            font-size: 1rem;
+            color: #714b4f;
+            margin-left: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .section-title.active::after {
+            transform: rotate(180deg); /* Flip the arrow */
+        }
+
+        /* Section Content Styling */
+        .section-content {
+            display: none;
+            padding: 1rem;
+            background: linear-gradient(135deg, #9c8da7 0%, #d0b3b5 100%);
+            border-radius: 0.375rem;
+            color: white;
+        }
+
+        .section-content.show {
+            display: block;
+        }
+
+        /* Button Styles */
+        .btn-custom {
+            background-color: #714b4f;
+            color: #fff;
+            border-radius: 50px;
+            padding: 10px 20px;
+            box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .btn-custom:hover {
+            background-color: #d0b3b5;
+            box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.2);
+            transform: translateY(-7px);
+        }
+
+        /* Card Layout for Sections */
+        .mb-4 {
+            border-left: 5px solid #9c8da7;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            background-color: white;
+            transition: all 0.3s ease;
+        }
+
+        .mb-4:hover {
+            transform: scale(1.03);
+        }
+
+        /* Section Show Animation */
+        .section-content {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease;
+        }
+
+        .section-content.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Media Queries for Mobile Responsiveness */
+        @media (max-width: 767px) {
+            .section-title {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <a class="navbar-brand" href="#">Maternity Care</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link" href="h1.html"><i class="bi bi-house-door"></i> Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#pregnancy"><i class="bi bi-heart-pulse"></i> Stages of Pregnancy</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#postnatal"><i class="bi bi-baby-carriage"></i> Postnatal Care</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#breastfeeding"><i class="bi bi-droplet-fill"></i> Breastfeeding Support</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <!-- Home Section -->
+        <div class="mb-4" id="home">
+            <h1 class="text-center">Welcome to Maternity Care</h1>
+            <p>
+                This website provides comprehensive information and resources on maternity care, including the stages of pregnancy, postnatal care, and breastfeeding support. Use the navigation bar to explore each section and find valuable tips, articles, and videos to guide you through your maternity journey.
+            </p>
+        </div>
+
+        <!-- Stages of Pregnancy -->
+        <div class="mb-4" id="pregnancy">
+            <h2 class="section-title toggle-button" data-target="#pregnancy-content">Stages of Pregnancy</h2>
+            <div class="section-content" id="pregnancy-content">
+                <p>
+                    Pregnancy is divided into three trimesters, each with its own set of developmental milestones and changes. Understanding these stages can help you prepare for what's to come and ensure a healthy pregnancy.
+                </p>
+                <ul>
+                    <li><strong>First Trimester:</strong> Weeks 1 to 12 – Major development of organs and structures.</li>
+                    <li><strong>Second Trimester:</strong> Weeks 13 to 26 – Fetal growth and development of features.</li>
+                    <li><strong>Third Trimester:</strong> Weeks 27 to Birth – Final development and preparation for birth.</li>
+                </ul>
+            </div>
+            <a href="mentcare.html" target="_blank" class="btn btn-custom">Learn More</a>
+        </div>
+
+        <!-- Postnatal Care -->
+        <div class="mb-4" id="postnatal">
+            <h2 class="section-title toggle-button" data-target="#postnatal-content">Postnatal Care</h2>
+            <div class="section-content" id="postnatal-content">
+                <p>
+                    Postnatal care focuses on the health and well-being of the mother after childbirth. This includes recovery from delivery, emotional support, and guidance on caring for the newborn.
+                </p>
+                <ul>
+                    <li>Recovery from delivery – Physical healing and managing pain.</li>
+                    <li>Emotional support – Addressing postpartum depression and emotional well-being.</li>
+                    <li>Newborn care – Feeding, bathing, and understanding your baby's needs.</li>
+                </ul>
+            </div>
+            <a href="postcare.html" target="_blank" class="btn btn-custom">Learn More</a>
+        </div>
+
+        <!-- Breastfeeding Support -->
+        <div class="mb-4" id="breastfeeding">
+            <h2 class="section-title toggle-button" data-target="#breastfeeding-content">Breastfeeding Support</h2>
+            <div class="section-content" id="breastfeeding-content">
+                <p>
+                    Breastfeeding provides essential nutrients to your baby and offers numerous health benefits. Get tips on breastfeeding techniques, dealing with common issues, and finding support resources.
+                </p>
+                <ul>
+                    <li>Breastfeeding techniques – Proper latching and feeding positions.</li>
+                    <li>Common issues – Dealing with soreness, engorgement, and low milk supply.</li>
+                    <li>Support resources – Finding lactation consultants and support groups.</li>
+                </ul>
+            </div>
+            <a href="breastfeed.html" target="_blank" class="btn btn-custom">Learn More</a>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.querySelectorAll('.toggle-button').forEach(function (button) {
+            button.addEventListener('click', function () {
+                const target = document.querySelector(button.getAttribute('data-target'));
+                target.classList.toggle('show');
+                button.classList.toggle('active');
+            });
+        });
+    </script>
+</body>
+</html>

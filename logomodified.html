@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Improved Login/Sign-Up</title>
+    <link rel="icon" href="wersafelogo3.png" type="image/x-icon">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+        body, html {
+            height: 100%;
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: rgb(238,174,202);
+            background: radial-gradient(circle, rgba(238,174,202,1) 0%, rgba(148,187,233,0.49360994397759106) 100%);
+            overflow: hidden;
+            color: #fff;
+        }
+
+        /* Container Styles */
+        .container {
+            position: relative;
+            width: 100%;
+            max-width: 1000px;
+            height: 600px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(15px);
+            overflow: hidden;
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        /* Panel Styles */
+        .panel {
+            width: 50%;
+            height: 100%;
+            padding: 2rem;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .login-panel {
+            background: linear-gradient(135deg, #4361ee, #3a0ca3);
+            transform: translateX(0);
+        }
+
+        .signup-panel {
+            background: linear-gradient(135deg, #f72585, #7209b7);
+            transform: translateX(100%);
+        }
+
+        /* Switch between panels */
+        .container.active .login-panel {
+            transform: translateX(-100%);
+        }
+
+        .container.active .signup-panel {
+            transform: translateX(-100%);
+        }
+
+        /* Form Styles */
+        .form-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 80%;
+        }
+
+        .form-container h2 {
+            margin-bottom: 2rem;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+        }
+
+        .form-container input, .form-container select {
+            width: 100%;
+            padding: 0.75rem;
+            margin: 0.75rem 0;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        /* Dropdown Styles */
+        .form-container select {
+            appearance: none; /* Remove default arrow */
+            background-color: rgba(255, 255, 255, 0.2); /* Match background */
+            padding-right: 2rem; /* Space for custom arrow */
+            position: relative;
+        }
+
+        .form-container select:focus {
+            box-shadow: 0 0 10px #48cae4, 0 0 20px #48cae4;
+            outline: none;
+        }
+
+        /* Button Styles */
+        .form-container button {
+            width: 100%;
+            padding: 0.75rem;
+            margin-top: 1rem;
+            border: none;
+            border-radius: 5px;
+            background-color: #3a0ca3;
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s, box-shadow 0.3s;
+        }
+
+        .form-container button:hover {
+            background-color: #00f5d4;
+            box-shadow: 0 0 20px #00f5d4, 0 0 40px #00f5d4;
+        }
+
+        /* Switch Button Styles */
+        .switch-container {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.7);
+            transition: transform 0.3s ease;
+        }
+
+        .switch-container:hover {
+            transform: scale(1.1);
+            text-shadow: 0 0 15px rgba(0, 255, 255, 0.9);
+        }
+
+        /* Message Area Styles */
+        .message {
+            margin-top: 1rem;
+            font-size: 1.2rem;
+            color: #fff;
+            display: none; /* Hidden by default */
+            padding: 1rem;
+            border-radius: 5px;
+            text-align: center;
+            background-color: #4caf50; /* Green color */
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+        .login-panel {
+            background-image: url('kr1.png'); /* Add your login background image */
+            background-repeat: no-repeat; /* Prevent repeating */
+            background-size: cover; /* Cover the entire panel */
+            transform: translateX(0);
+        }
+
+        .signup-panel {
+            background-image: url('kr1.png'); /* Add your signup background image */
+            background-repeat: no-repeat; /* Prevent repeating */
+            background-size: cover; /* Cover the entire panel */
+            transform: translateX(100%);
+        }
+        /* Image Styling */
+        img {
+            height: 200px;
+            width: 200px;
+            border-radius: 15%;
+            position: absolute;
+            top: 50%;
+            right: 50px;
+            transform: translateY(-50%);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                height: auto;
+                width: 90%;
+            }
+
+            .panel {
+                width: 100%;
+            }
+
+            img {
+                display: none;
+            }
+
+            .switch-container {
+                top: 10px;
+                right: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="panel login-panel">
+            <div class="form-container">
+                <h2 style="color:orange">Login</h2>
+                <form id="loginForm">
+                    <input type="text" id="loginEmail" placeholder="Email" required>
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                    <button type="submit">Login</button>
+                    <div class="message" id="loginMessage"></div> <!-- Moved message div below the button -->
+                </form>
+            </div>
+        </div>
+        <div class="panel signup-panel">
+            <div class="form-container">
+                <h2>Sign Up</h2>
+                <form id="signupForm">
+                    <input type="text" id="signupName" placeholder="Name" required>
+                    <select id="signupGender" required>
+                        <option value="" disabled selected>Gender</option>
+                        <option value="Male" style="color:black">Male</option>
+                        <option value="Female" style="color:black">Female</option>
+                        <option value="Other" style="color:black">Other</option>
+                    </select>
+                    <select id="signupOccupation" required>
+                        <option value="" disabled selected>Occupation</option>
+                        <option value="Student" style="color:black";>Student</option>
+                        <option value="Employed" style="color:black";>Employed</option>
+                        <option value="Unemployed" style="color:black";>Unemployed</option>
+                        <option value="Other" style="color:black";>Other</option>
+                    </select>
+                    <input type="date" id="signupDOB" placeholder="Date of Birth" required>
+                    <input type="email" id="signupEmail" placeholder="Email" required>
+                    <input type="password" id="signupPassword" placeholder="Password" required>
+                    <button type="submit">Sign Up</button>
+                    <div class="message" id="signupMessage"></div> <!-- Moved message div below the button -->
+                </form>
+            </div>
+        </div>
+        <div class="switch-container" id="switch">Sign Up</div>
+        <img src="crlogo.png" alt="Logo">
+    </div>
+
+    <script>
+        const container = document.getElementById('container');
+        const switchButton = document.getElementById('switch');
+        const loginForm = document.getElementById('loginForm');
+        const signupForm = document.getElementById('signupForm');
+        const loginMessageDiv = document.getElementById('loginMessage');
+        const signupMessageDiv = document.getElementById('signupMessage');
+
+        // In-memory "database" for demonstration
+        const users = [];
+
+        function displayMessage(messageDiv, text, isError = false) {
+            messageDiv.textContent = text;
+            messageDiv.style.display = 'block';
+            messageDiv.style.backgroundColor = isError ? '#f44336' : '#4caf50'; // Red for error, green for success
+            setTimeout(() => {
+                messageDiv.style.display = 'none';
+            }, 3000);
+        }
+
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+
+            const user = users.find(u => u.email === email && u.password === password);
+            if (user) {
+                displayMessage(loginMessageDiv, 'Login successful!');
+                setTimeout(() => {
+                    window.location.href = 'rough1.html'; // Redirect to rough.html after 1 second
+                }, 1000); // Adjust the delay time if needed
+            } else {
+                displayMessage(loginMessageDiv, 'Invalid email or password!', true);
+            }
+        });
+
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('signupName').value;
+            const gender = document.getElementById('signupGender').value;
+            const occupation = document.getElementById('signupOccupation').value;
+            const dob = document.getElementById('signupDOB').value;
+            const email = document.getElementById('signupEmail').value;
+            const password = document.getElementById('signupPassword').value;
+
+            // Check if email already exists
+            if (users.some(u => u.email === email)) {
+                displayMessage(signupMessageDiv, 'Email already exists!', true);
+                return;
+            }
+
+            // Add user to "database"
+            users.push({ name, gender, occupation, dob, email, password });
+            displayMessage(signupMessageDiv, 'Sign Up successful! Please log in.');
+            signupForm.reset();
+            container.classList.remove('active'); // Switch to login panel after sign up
+        });
+
+        switchButton.addEventListener('click', () => {
+            container.classList.toggle('active');
+            switchButton.textContent = container.classList.contains('active') ? 'Login' : 'Sign Up';
+        });
+    </script>
+</body>
+</html>

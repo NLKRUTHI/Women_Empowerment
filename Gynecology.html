@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gynecology | Women's Health Services</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth; /* Enables smooth scrolling */
+        }
+
+       
+        header {
+    background-color: #6d7a89;
+    color: rgb(131, 109, 109);
+    padding: 2rem;
+    height: 500px;
+    background-image: url('gn2.png'); /* Ensure this image path is correct */
+    background-size: cover; /* Ensures the background image covers the entire header */
+    background-position: center; /* Centers the background image */
+    text-align: center; /* Centers text within the header */
+}
+.hero-section {
+    padding: 4rem 2rem; /* Add padding for better spacing */
+    background-color: rgba(146, 132, 132, 0.5); /* Semi-transparent background for text readability */
+}
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem; /* Adjust font size for smaller screens */
+    }
+
+    header {
+        padding: 1rem; /* Reduce padding for smaller screens */
+    }
+}
+
+
+        .hero-section h1 {
+            font-weight: bold;
+        }
+
+        .section-title {
+            margin-bottom: 40px;
+        }
+
+        .card-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: #d9a7a7;
+        } 
+        h1{
+            color: rgb(114, 62, 73);
+        }
+        .navbar {
+    background-color: rgba(159, 193, 198, 0.8); /* Semi-transparent background for the navbar */
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #dbafc3; /* Adjust text color */
+}
+
+.nav-link.active {
+    color: rgb(107, 129, 112); /* Highlight active link */
+}
+
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Women's Health Services</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="h2.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#important-info">Gynecology</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule-appointment">Schedule Appointment</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#find-gynecologist">Find a Gynecologist</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#health-resources">Health Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faqs">FAQs</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+     <header>
+    <section id="hero" class="hero-section text-center text-white">
+        <div class="container">
+            <h1 class="display-4">Gynecology Services</h1>
+            <p class="lead">Your guide to women's reproductive health</p>
+        </div>
+    </section>
+</header>
+    <!-- Important Information Section -->
+    <section id="important-info" class="container my-5">
+        <h2 class="text-center mb-4">Important Information</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Routine Check-Ups</h3>
+                <p>Regular gynecological check-ups are essential for maintaining reproductive health. Learn what to expect during your visits.</p>
+            </div>
+            <div class="col-md-6">
+                <h3>Birth Control Options</h3>
+                <p>Explore various birth control methods, including their benefits and side effects, to make informed choices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Helpful Tips</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Maintaining Regular Check-Ups</h5>
+                            <p class="card-text">Stay on top of your health with regular visits to your gynecologist.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Understanding Your Body</h5>
+                            <p class="card-text">Get to know the changes your body goes through and how to manage them.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Choosing the Right Birth Control</h5>
+                            <p class="card-text">Consider your lifestyle and health needs when selecting birth control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Appointment Section -->
+    <section id="schedule-appointment" class="container my-5">
+        <h2 class="text-center mb-4">Schedule an Appointment</h2>
+        <div class="text-center">
+            <p>Ready to take the next step? Book your appointment online with our easy-to-use scheduler.</p>
+            <a href="schedule.html" class="btn btn-primary">Schedule Now</a>
+        </div>
+    </section>
+
+    <!-- Health Resources Section -->
+    <section id="health-resources" class="container my-5">
+        <h2 class="text-center mb-4">Health Resources</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Articles and Guides</h3>
+                <p>Browse our collection of informative articles and guides on women's health.</p>
+                <a href="gynearticle.html" class="btn btn-outline-secondary">Explore Resources</a>
+            </div>
+            <div class="col-md-6">
+                <h3>Video Tutorials</h3>
+                <p>Watch expert-led tutorials to learn more about your reproductive health.</p>
+                <a href="videos.html" class="btn btn-outline-secondary">Watch Videos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Find a Gynecologist Section -->
+    <section id="find-gynecologist" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Find a Gynecologist</h2>
+            <div class="text-center">
+                <p>Search for a trusted gynecologist in your area to get the care you need.</p>
+                <a href="find-doctor.html" class="btn btn-primary">Find a Doctor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <!-- FAQs Section -->
+<section id="faqs" class="bg-light py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+        <div class="accordion" id="faqAccordion">
+            <!-- FAQ 1 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                        What should I expect during a gynecological exam?
+                    </button>
+                </h2>
+                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        A gynecological exam typically includes a pelvic exam, Pap smear, and breast exam. It’s a routine part of your health care.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 2 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        How do I choose the right birth control method?
+                    </button>
+                </h2>
+                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Consider your health needs, lifestyle, and personal preferences when selecting a birth control method. Consult with your gynecologist for personalized advice.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 3 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        How often should I get a Pap smear?
+                    </button>
+                </h2>
+                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        It’s generally recommended to get a Pap smear every three years starting at age 21. However, frequency may vary based on age, medical history, and your doctor’s advice.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 4 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFour">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                        What are the signs of menopause?
+                    </button>
+                </h2>
+                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Common signs of menopause include hot flashes, night sweats, mood swings, and irregular periods. Discuss any symptoms with your doctor to manage them effectively.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 5 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingFive">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                        How can I reduce the risk of cervical cancer?
+                    </button>
+                </h2>
+                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Regular Pap smears, HPV vaccination, and practicing safe sex can significantly reduce the risk of cervical cancer. Discuss further preventive measures with your gynecologist.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 6 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSix">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                        What should I do if I experience unusual vaginal discharge?
+                    </button>
+                </h2>
+                <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Unusual discharge can be a sign of infection or other health issues. It’s important to consult your gynecologist if you notice any changes in color, odor, or consistency.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 7 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingSeven">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                        What is HPV, and should I be concerned about it?
+                    </button>
+                </h2>
+                <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Human Papillomavirus (HPV) is a common sexually transmitted infection that can cause cervical cancer. HPV vaccination and regular screening are key to prevention.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 8 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingEight">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                        How can I manage menstrual cramps effectively?
+                    </button>
+                </h2>
+                <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Over-the-counter pain relievers, regular exercise, heat therapy, and relaxation techniques can help manage menstrual cramps. For severe pain, consult your gynecologist.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 9 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingNine">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
+                        When should I start seeing a gynecologist regularly?
+                    </button>
+                </h2>
+                <div id="collapseNine" class="accordion-collapse collapse" aria-labelledby="headingNine" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        It's recommended to start seeing a gynecologist around the age of 13-15 or when you become sexually active. Early visits help build a relationship and address any health concerns.
+                    </div>
+                </div>
+            </div>
+            <!-- FAQ 10 -->
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="headingTen">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+                        How can I track my menstrual cycle?
+                    </button>
+                </h2>
+                <div id="collapseTen" class="accordion-collapse collapse" aria-labelledby="headingTen" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You can track your menstrual cycle using a calendar, mobile apps, or journals. Regular tracking helps you notice patterns and identify any irregularities.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-3">
+        <p>&copy; 2024 Women's Health Services. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.7/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maternity Care</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            color: #343a40;
+        }
+        .section {
+            margin-top: 30px;
+        }
+        .section h2 {
+            color: #5a2e6f;
+            margin-bottom: 20px;
+        }
+        .tips {
+            margin-top: 20px;
+            background-color: #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .tips h4 {
+            margin-bottom: 10px;
+        }
+        .video-container {
+            margin-top: 20px;
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .btn-custom {
+            background-color: #5a2e6f;
+            color: #fff;
+        }
+        .btn-custom:hover {
+            background-color: #3b1d4f;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <a class="navbar-brand" href="#">Maternity Care</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="men.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#postnatal">Postnatal Care</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recovery">Recovery from Delivery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#emotional-support">Emotional Support</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#newborn-care">Newborn Care</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Home Section -->
+        <div class="mb-4" id="home">
+            <h1 class="text-center">Welcome to Maternity Care</h1>
+            <p>
+                This website provides comprehensive information and resources on maternity care, including postnatal care. Use the navigation bar to explore each section and find valuable tips, articles, and videos to guide you through your maternity journey.
+            </p>
+        </div>
+
+        <!-- Postnatal Care -->
+        <div class="section" id="postnatal">
+            <h2>Postnatal Care</h2>
+            <p>
+                Postnatal care focuses on the health and well-being of the mother after childbirth. This includes recovery from delivery, emotional support, and guidance on caring for the newborn.
+            </p>
+        </div>
+
+        <!-- Recovery from Delivery -->
+        <div class="section" id="recovery">
+            <h2>Recovery from Delivery</h2>
+            <p>
+                After childbirth, your body needs time to heal. This includes managing pain, addressing physical changes, and getting adequate rest.
+            </p>
+            
+            <div class="video-container mt-4">
+                <iframe src="https://www.youtube.com/embed/dHdh3eNZnW8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="tips">
+                <h4>Tips for Recovery:</h4>
+                <ul>
+                    <li>Follow your doctor's advice on pain management and medication.</li>
+                    <li>Use a pillow for added comfort while sitting or breastfeeding.</li>
+                    <li>Engage in gentle exercises as recommended by your healthcare provider.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Emotional Support -->
+        <div class="section" id="emotional-support">
+            <h2>Emotional Support</h2>
+            <p>
+                Postpartum emotional well-being is crucial. Addressing feelings of sadness or anxiety and seeking support can aid in recovery.
+            </p>
+            
+            <div class="video-container mt-4">
+                <iframe src="https://www.youtube.com/embed/K_3NlTtybIA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="tips">
+                <h4>Tips for Emotional Well-being:</h4>
+                <ul>
+                    <li>Connect with a support group or counselor for postpartum support.</li>
+                    <li>Practice self-care and allow yourself time to rest and recharge.</li>
+                    <li>Communicate openly with your partner and loved ones about your feelings.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Newborn Care -->
+        <div class="section" id="newborn-care">
+            <h2>Newborn Care</h2>
+            <p>
+                Caring for a newborn involves feeding, bathing, and understanding your baby's needs for comfort and health.
+            </p>
+            
+            <div class="video-container mt-4">
+                <iframe src="https://www.youtube.com/embed/itZ0t9jmHOg" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="tips">
+                <h4>Tips for Newborn Care:</h4>
+                <ul>
+                    <li>Follow safe sleep guidelines and create a comfortable sleeping environment.</li>
+                    <li>Establish a feeding routine and learn proper breastfeeding or bottle-feeding techniques.</li>
+                    <li>Keep your baby’s environment clean and practice good hygiene.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

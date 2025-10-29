@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gynecology | Women's Health Services</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            scroll-behavior: smooth; /* Enables smooth scrolling */
+            position: relative; /* To position the floating buttons */
+        }
+
+        header {
+            background-color: #6d7a89;
+            color: rgb(131, 109, 109);
+            padding: 2rem;
+            height: 500px;
+            background-image: url('gn2.png'); /* Ensure this image path is correct */
+            background-size: cover; /* Ensures the background image covers the entire header */
+            background-position: center; /* Centers the background image */
+            text-align: center; /* Centers text within the header */
+        }
+
+        .hero-section {
+            padding: 4rem 2rem; /* Add padding for better spacing */
+            background-color: rgba(146, 132, 132, 0.5); /* Semi-transparent background for text readability */
+        }
+
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2.5rem; /* Adjust font size for smaller screens */
+            }
+
+            header {
+                padding: 1rem; /* Reduce padding for smaller screens */
+            }
+        }
+
+        .hero-section h1 {
+            font-weight: bold;
+        }
+
+        .section-title {
+            margin-bottom: 40px;
+        }
+
+        .card-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: #d9a7a7;
+        } 
+        h1 {
+            color: rgb(114, 62, 73);
+        }
+
+        /* Floating Circle Navigation */
+        .floating-nav {
+            
+            
+            display: flex;
+            justify-content: center; /* Center the items horizontally */
+            gap: 15px; /* Space between the circles */
+            margin-top: 20px; /* Space from header */
+        
+        }
+
+        .circle-btn {
+            display: block;
+    width: 120px; /* Circle size */
+    height: 120px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 120px; /* Center text or content */
+    font-size: 16px;
+    color: white; /* Text color (if any text) */
+    text-decoration: none; /* Remove underline for links */
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-size: cover; /* Ensure image covers the entire circle */
+    background-position: center; /* Center the image */
+    background-repeat: no-repeat;
+        }
+        .circle-btn:hover{
+            transform: translateY(-10px); /* Floating effect */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+        }
+        
+/* Unique images for each button */
+.btn-6 {
+    background-image: url('wersafelogo3.png'); /* Path to your image */
+}
+.btn-1 {
+    background-image: url('g8.jpg'); /* Path to your image */
+}
+
+.btn-2 {
+    background-image: url('g9.png'); /* Path to your image */
+}
+
+.btn-3 {
+    background-image: url('g10.jpg'); /* Path to your image */
+}
+
+.btn-4 {
+    background-image: url('g11.png'); /* Path to your image */
+}
+
+.btn-5 {
+    background-image: url('g12.png'); /* Path to your image */
+}
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <header>
+        <section id="hero" class="hero-section text-center text-white">
+            <div class="container">
+                <h1 class="display-4">Gynecology Services</h1>
+                <p class="lead">Your guide to women's reproductive health</p>
+            </div>
+        </section>
+    </header>
+    <br><br>
+    <div class="floating-nav">
+        <a href="h2.html" class="circle-btn btn-6" style="color: black;">Home</a>
+        <a href="#important-info" class="circle-btn btn-1" style="color: black;">Gynecological</a>
+        <a href="#schedule-appointment" class="circle-btn btn-2"  style="color: black;">Schedule</a>
+        <a href="#health-resources" class="circle-btn btn-3" style="color: black;">Health Resource</a>
+        <a href="#find-gynecologist" class="circle-btn btn-4" style="color: black;">Find</a>
+        <a href="#faqs" class="circle-btn btn-5" style="color: black;">FAQs</a>
+    </div>
+    <!-- Important Information Section -->
+    <section id="important-info" class="container my-5">
+        <h2 class="text-center mb-4">Important Information</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Routine Check-Ups</h3>
+                <p>Regular gynecological check-ups are essential for maintaining reproductive health. Learn what to expect during your visits.</p>
+            </div>
+            <div class="col-md-6">
+                <h3>Birth Control Options</h3>
+                <p>Explore various birth control methods, including their benefits and side effects, to make informed choices.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Helpful Tips</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Maintaining Regular Check-Ups</h5>
+                            <p class="card-text">Stay on top of your health with regular visits to your gynecologist.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Understanding Your Body</h5>
+                            <p class="card-text">Get to know the changes your body goes through and how to manage them.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <h5 class="card-title">Choosing the Right Birth Control</h5>
+                            <p class="card-text">Consider your lifestyle and health needs when selecting birth control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Appointment Section -->
+    <section id="schedule-appointment" class="container my-5">
+        <h2 class="text-center mb-4">Schedule an Appointment</h2>
+        <div class="text-center">
+            <p>Ready to take the next step? Book your appointment online with our easy-to-use scheduler.</p>
+            <a href="schedule.html" class="btn btn-primary">Schedule Now</a>
+        </div>
+    </section>
+
+    <!-- Health Resources Section -->
+    <section id="health-resources" class="container my-5">
+        <h2 class="text-center mb-4">Health Resources</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <h3>Articles and Guides</h3>
+                <p>Browse our collection of informative articles and guides on women's health.</p>
+                <a href="gynearticle.html" class="btn btn-outline-secondary">Explore Resources</a>
+            </div>
+            <div class="col-md-6">
+                <h3>Video Tutorials</h3>
+                <p>Watch expert-led tutorials to learn more about your reproductive health.</p>
+                <a href="videos.html" class="btn btn-outline-secondary">Watch Videos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Find a Gynecologist Section -->
+    <section id="find-gynecologist" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Find a Gynecologist</h2>
+            <div class="text-center">
+                <p>Search for a trusted gynecologist in your area to get the care you need.</p>
+                <a href="find-doctor.html" class="btn btn-primary">Find a Doctor</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs Section -->
+    <section id="faqs" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <!-- FAQ 1 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            What should I expect during a gynecological exam?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            A gynecological exam usually includes a pelvic exam, Pap smear, and a discussion about your health history.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            How often should I have a check-up?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Most women should have a check-up at least once a year. However, your gynecologist may recommend more frequent visits based on your health needs.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            What are the different birth control options?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            There are many options, including pills, IUDs, patches, and condoms. It's best to discuss with your doctor which method is right for you.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Circle Navigation -->
+    
+
+    <!-- Footer Section -->
+    <footer class="text-center text-lg-start">
+        <div class="text-center p-3">
+            © 2024 Women's Health Services. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f2f2f2;
+            padding-top: 50px;
+        }
+        button {
+            padding: 15px;
+            background-color: #ff4c4c;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Your Safety is Our Priority</h1>
+    <p>Click the button below to share your live location with your emergency contact.</p>
+    <button id="shareLocationBtn">Share Live Location</button>
+
+    <script>
+        document.getElementById('shareLocationBtn').addEventListener('click', function() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(function(position) {
+                    let latitude = position.coords.latitude;
+                    let longitude = position.coords.longitude;
+
+                    // Send the location to the emergency contact
+                    sendLocation(latitude, longitude);
+                }, function(error) {
+                    alert('Error in accessing location: ' + error.message);
+                });
+            } else {
+                alert('Geolocation is not supported by your browser.');
+            }
+        });
+
+        function sendLocation(latitude, longitude) {
+            // Send the live location to the emergency contact (replace this with actual sending logic, API call, etc.)
+            alert('Location sent: Latitude: ' + latitude + ', Longitude: ' + longitude);
+            // Example: Use an API like Twilio or EmailJS to send location data via SMS or email
+        }
+    </script>
+</body>
+</html>

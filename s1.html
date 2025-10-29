@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sliding Login/Sign-Up</title>
+<link rel="icon" href="wersafelogo3.png" type="image/x-icon">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+    body, html {
+        height: 100%;
+        margin: 0;
+        font-family: 'Roboto', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #7c6077, #815466, #be7072);
+        overflow: hidden;
+        color: #fff;
+    }
+    
+    #left{
+        height: 500px;
+        width: 70%;
+        float: left;
+    }
+    #right{
+        height: 500px;
+        width: 20%;
+        float:right;
+    }
+    img{
+        float: right;
+        padding: 10px;
+        height: 200px;
+        width: 200px;
+        border-radius: 20%;
+    }
+    .container {
+        position: relative;
+        width: 800px;
+        height: 500px;
+        background: rgba(213, 158, 158, 0.1);
+        border-radius: 10px;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        backdrop-filter: blur(10px);
+        overflow: hidden;
+        display: flex;
+        /* Default background image */
+        background-size: cover;
+        transition: background-image 0.5s ease-in-out;
+    }
+ 
+    .panel {
+        width: 400px;
+        height: 100%;
+        padding: 2rem;
+        box-sizing: border-box;
+        transition: transform 0.5s ease-in-out;
+    }
+    
+    .login-panel {
+        transform: translateX(0);
+    }
+
+    .signup-panel {
+        transform: translateX(100%);
+    }
+
+    .container.active .login-panel {
+        transform: translateX(-100%);
+    }
+
+    .container.active .signup-panel {
+        transform: translateX(-100%);
+    }
+
+    .form-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .form-container h2 {
+        margin-bottom: 1.5rem;
+        color: #94b9cf;
+        text-shadow: 0 0 10px rgba(147, 121, 139, 0.7);
+    }
+
+    .form-container input {
+        width: 80%;
+        padding: 0.75rem;
+        margin: 0.5rem 0;
+        border: 1px solid #a2c4df;
+        border-radius: 5px;
+        font-size: 1rem;
+        background: rgba(255, 255, 255, 0.2);
+        color: #fff;
+    }
+    .container {
+    position: relative;
+    width: 500px; /* Adjust as needed */
+    height: 500px; /* Adjust as needed */
+}
+
+
+img {
+    position: absolute;
+    top: 50%; /* Adjust as needed */
+    right: 50px; /* Adjust as needed */
+    transform: translateY(-50%);
+    height: 200px;
+    width: 200px;
+    border-radius: 10%;
+}
+    .form-container input:focus {
+        border-color: #00f3ff;
+        box-shadow: 0 0 5px #00f3ff;
+        outline: none;
+    }
+
+    .form-container button {
+        width: 80%;
+        padding: 0.75rem;
+        margin-top: 1rem;
+        border: none;
+        border-radius: 5px;
+        background-color: #936b81;
+        color: white;
+        font-size: 1rem;
+        cursor: pointer;
+        transition: background-color 0.3s, box-shadow 0.3s;
+    }
+
+    .form-container button:hover {
+        background-color: #00c3cc;
+        box-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 30px #00f3ff;
+    }
+
+    .switch-container {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        cursor: pointer;
+        font-size: 1rem;
+        color: #00f3ff;
+        text-shadow: 0 0 10px rgba(0, 243, 255, 0.7);
+    }
+
+</style>
+</head>
+<body>
+    <div class="container">
+        <div id="left">
+            <div class="container" id="container">
+                <div class="panel login-panel">
+                    <div class="form-container">
+                        <h2>Login</h2>
+                        <form id="loginForm">
+                            <input type="text" placeholder="Username" required>
+                            <input type="password" placeholder="Password" required>
+                            <button type="submit">Login</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="panel signup-panel">
+                    <div class="form-container">
+                        <h2>Sign Up</h2>
+                        <form id="signupForm">
+                            <input type="text" placeholder="Username" required>
+                            <input type="email" placeholder="Email" required>
+                            <input type="password" id="signUpPassword" placeholder="Password" required>
+                            <div class="password-requirements" id="passwordRequirements">
+                                Password must be at least 9 characters long, and include uppercase letters, lowercase letters, and numbers.
+                            </div>
+                            <button type="submit">Sign Up</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="switch-container" id="switch">Sign Up</div> 
+        </div>
+        <div id="right">
+            <img src="crlogo.png">
+        </div>           
+    </div>
+    <script>
+        const container = document.getElementById('container');
+        const switchButton = document.getElementById('switch');
+        const signUpPassword = document.getElementById('signUpPassword');
+        const passwordRequirements = document.getElementById('passwordRequirements');
+        const loginForm = document.getElementById('loginForm');
+        const signupForm = document.getElementById('signupForm');
+        let isLogin = true;
+
+        switchButton.addEventListener('click', () => {
+            container.classList.toggle('active');
+            switchButton.textContent = isLogin ? 'Login' : 'Sign Up';
+            isLogin = !isLogin;
+        });
+
+        signUpPassword.addEventListener('input', () => {
+            const password = signUpPassword.value;
+            const minLength = 9;
+            const strongPasswordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d).+$/;
+            if (password.length < minLength || !strongPasswordRegex.test(password)) {
+                passwordRequirements.style.color = '#ff4f4f';
+            } else {
+                passwordRequirements.style.color = '#00f3ff';
+            }
+        });
+
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('You have successfully logged in!');
+        });
+
+        signupForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            window.location.href = 'rough1.html';
+        });
+    </script>
+</body>
+</html>

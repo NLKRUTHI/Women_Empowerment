@@ -1,0 +1,23 @@
+body {
+    background-color: #7f8d95;
+}
+
+header {
+    background-color: #73465e;
+    color: rgb(214, 174, 174);
+    padding: 2rem;
+    
+}
+
+.card {
+    margin-bottom: 1rem;
+}
+
+footer {
+    margin-top: 2rem;
+    background-color: #7a6d81;
+}
+.btn{
+    background-color: rgb(148, 116, 106);
+    color: cadetblue;
+}

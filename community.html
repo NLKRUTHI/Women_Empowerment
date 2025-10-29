@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Forum for Women</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        /* Custom Styles */
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            margin-bottom: 30px;
+        }
+        .card-deck .card {
+            margin-bottom: 20px;
+        }
+        footer {
+            margin-top: 30px;
+            padding: 20px;
+        }
+        footer a {
+            color: #007bff;
+        }
+        #postList .post {
+            border-bottom: 1px solid #ddd;
+            padding: 10px;
+        }
+        #postList .post:last-child {
+            border-bottom: none;
+        }
+        #postList .post-title {
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">Community Forum</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item"><a class="nav-link" href="#forums">Forums</a></li>
+                <li class="nav-item"><a class="nav-link" href="#share-thoughts">Share Your Thoughts</a></li>
+                <li class="nav-item"><a class="nav-link" href="#events">Events</a></li>
+                <li class="nav-item"><a class="nav-link" href="#resources">Resources</a></li>
+            </ul>
+            <form class="form-inline my-2 my-lg-0">
+                <input class="form-control mr-sm-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success my-2 my-sm-0" type="submit">Search</button>
+            </form>
+        </div>
+    </nav>
+
+    <!-- Main Section -->
+    <div class="container my-5">
+        <h1>Welcome to the Community Forum</h1>
+        <p>Connect with other women, share your experiences, and participate in meaningful discussions.</p>
+
+        <!-- Forums Section -->
+        <section id="forums" class="my-5">
+            <h2>Forums</h2>
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">General Discussions</h5>
+                    <p class="card-text">Engage in conversations on various topics. Share your thoughts and experiences.</p>
+                    <a href="general-discussions.html" class="btn btn-primary">Visit Forum</a>
+                </div>
+            </div>
+            <div class="card mt-3">
+                <div class="card-body">
+                    <h5 class="card-title">Health and Wellness</h5>
+                    <p class="card-text">Discuss health, wellness, and self-care practices with others.</p>
+                    <a href="health-wellness.html" class="btn btn-primary">Visit Forum</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Share Your Thoughts Section -->
+        <section id="share-thoughts" class="my-5">
+            <h2>Share Your Thoughts</h2>
+            <form id="shareForm">
+                <div class="form-group">
+                    <label for="postTitle">Title</label>
+                    <input type="text" class="form-control" id="postTitle" placeholder="Enter title">
+                </div>
+                <div class="form-group">
+                    <label for="postContent">Content</label>
+                    <textarea class="form-control" id="postContent" rows="5" placeholder="Write your thoughts here..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Post</button>
+            </form>
+            <div id="postList" class="mt-4">
+                <h4>Recent Posts</h4>
+                <!-- Posts will be dynamically added here -->
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="my-5">
+            <h2>Upcoming Events</h2>
+            <div class="list-group">
+                <a href="#" class="list-group-item list-group-item-action">
+                    <h5 class="mb-1">Wellness Workshop</h5>
+                    <p class="mb-1">Join us for a workshop focused on wellness and self-care.</p>
+                    <small>Date: August 30, 2024 | Time: 10:00 AM - 12:00 PM</small>
+                </a>
+                <a href="#" class="list-group-item list-group-item-action">
+                    <h5 class="mb-1">Networking Event</h5>
+                    <p class="mb-1">Connect with other women professionals and expand your network.</p>
+                    <small>Date: September 5, 2024 | Time: 6:00 PM - 8:00 PM</small>
+                </a>
+            </div>
+        </section>
+
+        <!-- Resources Section -->
+        <section id="resources" class="my-5">
+            <h2>Resources</h2>
+            <div class="card-deck">
+                <div class="card">
+                    <img src="resource1.jpg" class="card-img-top" alt="Resource 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Mental Health Guide</h5>
+                        <p class="card-text">Helpful tips and resources for managing mental health.</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="resource2.jpg" class="card-img-top" alt="Resource 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Healthy Eating Tips</h5>
+                        <p class="card-text">Guidance on maintaining a balanced and nutritious diet.</p>
+                        <a href="#" class="btn btn-primary">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light py-4">
+        <div class="container text-center">
+            <p>Contact Us: <a href="mailto:support@communityforum.com">support@communityforum.com</a></p>
+            <p>Follow us on <a href="#">Social Media</a></p>
+            <p><a href="#">Subscribe to our Newsletter</a></p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script>
+        // JavaScript to handle form submission and display posts
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('shareForm');
+            const postList = document.getElementById('postList');
+        
+            form.addEventListener('submit', function(event) {
+                event.preventDefault();
+        
+                const title = document.getElementById('postTitle').value;
+                const content = document.getElementById('postContent').value;
+        
+                if (title && content) {
+                    const postItem = document.createElement('div');
+                    postItem.className = 'post mb-3';
+                    postItem.innerHTML = `<div class="post-title">${title}</div><div class="post-content">${content}</div>`;
+                    postList.insertBefore(postItem, postList.firstChild);
+        
+                    // Clear form fields
+                    form.reset();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

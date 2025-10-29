@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Page</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+    body {
+        font-family: 'Roboto', sans-serif;
+        margin: 0;
+        padding: 0;
+        color: #7c5757;
+    }
+    .entry-page {
+        background: url('saftey4.png') no-repeat center center;
+        background-size: cover;
+        height: 100vh; /* Full height of the viewport */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+    }
+    nav {
+        background: #584550;
+        color: white;
+        padding: 1rem;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 1rem;
+        cursor: pointer;
+        position: relative;
+    }
+    nav .dropdown {
+        display: none;
+        position: absolute;
+        background-color: #584550;
+        top: 100%;
+        left: 0;
+        flex-direction: column;
+        min-width: 200px;
+        z-index: 1;
+    }
+    nav .dropdown a {
+        padding: 1rem;
+        border-top: 1px solid #7c5757;
+        margin: 0;
+    }
+    nav .dropdown a:hover {
+        background-color: #7c5757;
+    }
+    .container {
+        padding: 2rem;
+    }
+    .section {
+        margin-bottom: 2rem;
+    }
+    .section h2 {
+        margin-bottom: 1rem;
+    }
+    .section ul {
+        list-style: none;
+        padding: 0;
+    }
+    .section ul li {
+        margin-bottom: 0.5rem;
+    }
+</style>
+</head>
+<body>
+<div class="entry-page">
+    <h1>Welcome to Our Website!</h1>
+    <p>We are glad to have you here. Explore our services and features.</p>
+    <a href="#home" style="color: white; background-color: #584550; padding: 0.5rem 1rem; text-decoration: none;">Enter</a>
+</div>
+<nav>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('home-dropdown')">Home</a>
+        <div class="dropdown" id="home-dropdown">
+            <a href="#home">Home 1</a>
+            <a href="#home">Home 2</a>
+            <a href="#home">Home 3</a>
+        </div>
+    </div>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('safety-dropdown')">Safety</a>
+        <div class="dropdown" id="safety-dropdown">
+            <a href="#personal-safety">Personal Safety Tips</a>
+            <a href="#emergency-contacts">Emergency Contacts</a>
+            <a href="#self-defense">Self-defense Techniques</a>
+        </div>
+    </div>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('services-dropdown')">Services</a>
+        <div class="dropdown" id="services-dropdown">
+            <a href="#health-services">Health Services</a>
+            <a href="#legal-assistance">Legal Assistance</a>
+            <a href="#community-support">Community Support</a>
+        </div>
+    </div>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('category-dropdown')">Category</a>
+        <div class="dropdown" id="category-dropdown">
+            <a href="#health-wellness">Health & Wellness</a>
+            <a href="#education">Education</a>
+            <a href="#career">Career</a>
+        </div>
+    </div>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('about-dropdown')">About Us</a>
+        <div class="dropdown" id="about-dropdown">
+            <a href="#about">Our Mission</a>
+            <a href="#about">Our Vision</a>
+            <a href="#about">Our Team</a>
+        </div>
+    </div>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('contact-dropdown')">Contact Us</a>
+        <div class="dropdown" id="contact-dropdown">
+            <a href="#contact">Contact Form</a>
+            <a href="#contact">Email Us</a>
+            <a href="#contact">Call Us</a>
+        </div>
+    </div>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('emergency-dropdown')">Emergency</a>
+        <div class="dropdown" id="emergency-dropdown">
+            <a href="#emergency-procedures">Emergency Procedures</a>
+            <a href="#important-numbers">Important Numbers</a>
+            <a href="#first-aid-tips">First Aid Tips</a>
+        </div>
+    </div>
+    <div class="dropdown-container">
+        <a onclick="toggleDropdown('track-dropdown')">Track</a>
+        <div class="dropdown" id="track-dropdown">
+            <a href="#order-tracking">Order Tracking</a>
+            <a href="#service-requests">Service Requests</a>
+            <a href="#appointment-schedules">Appointment Schedules</a>
+        </div>
+    </div>
+</nav>
+<div class="container">
+    <div class="section" id="home">
+        <h2>Home</h2>
+        <p>Welcome to the home page!</p>
+    </div>
+    <div class="section" id="safety">
+        <h2>Safety</h2>
+        <ul>
+            <li id="personal-safety">Personal Safety Tips</li>
+            <li id="emergency-contacts">Emergency Contacts</li>
+            <li id="self-defense">Self-defense Techniques</li>
+        </ul>
+    </div>
+    <div class="section" id="services">
+        <h2>Services</h2>
+        <ul>
+            <li>Health Services</li>
+            <li>Legal Assistance</li>
+            <li>Community Support</li>
+        </ul>
+    </div>
+    <div class="section" id="category">
+        <h2>Category</h2>
+        <ul>
+            <li>Health & Wellness</li>
+            <li>Education</li>
+            <li>Career</li>
+        </ul>
+    </div>
+    <div class="section" id="about">
+        <h2>About Us</h2>
+        <p>Information about our mission, vision, and team.</p>
+    </div>
+    <div class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>Contact information and form to reach us.</p>
+    </div>
+    <div class="section" id="emergency">
+        <h2>Emergency</h2>
+        <ul>
+            <li>Emergency Procedures</li>
+            <li>Important Numbers</li>
+            <li>First Aid Tips</li>
+        </ul>
+    </div>
+    <div class="section" id="track">
+        <h2>Track</h2>
+        <ul>
+            <li>Order Tracking</li>
+            <li>Service Requests</li>
+            <li>Appointment Schedules</li>
+        </ul>
+    </div>
+</div>
+<script>
+    function toggleDropdown(id) {
+        var dropdown = document.getElementById(id);
+        var allDropdowns = document.querySelectorAll('.dropdown');
+        allDropdowns.forEach(function(dd) {
+            if (dd.id !== id) {
+                dd.style.display = 'none';
+            }
+        });
+        if (dropdown.style.display === 'flex') {
+            dropdown.style.display = 'none';
+        } else {
+            dropdown.style.display = 'flex';
+        }
+    }
+    document.addEventListener('click', function(event) {
+        var isClickInside = event.target.closest('nav');
+        if (!isClickInside) {
+            var allDropdowns = document.querySelectorAll('.dropdown');
+            allDropdowns.forEach(function(dd) {
+                dd.style.display = 'none';
+            });
+        }
+    });
+</script>
+</body>
+</html>

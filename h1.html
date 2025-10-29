@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women Health Services</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        /* Container for floating circles */
+        .floating-menu {
+            display: flex;
+            justify-content: center; /* Center the items horizontally */
+            gap: 15px; /* Space between the circles */
+            margin-top: 20px; /* Space from header */
+        }
+
+        /* Individual floating circle items */
+        .floating-item {
+            display: block;
+            width: 120px; /* Circle size */
+            height: 120px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 120px; /* Center text or content */
+            font-size: 16px;
+            color: white; /* Text color (if any text) */
+            text-decoration: none; /* Remove underline for links */
+            transition: transform 0.3s, box-shadow 0.3s;
+            background-size: cover; /* Ensure image covers the entire circle */
+            background-position: center; /* Center the image */
+            background-repeat: no-repeat; /* No image repeat */
+        }
+
+        /* Floating effect on hover */
+        .floating-item:hover {
+            transform: translateY(-10px); /* Floating effect */
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5); /* Shadow for depth */
+        }
+
+        /* Apply unique background images for each circle */
+        .floating-item:nth-child(1) {
+            background-image: url('wersafelogo3.png'); /* Replace with actual image path */
+        }
+        .floating-item:nth-child(2) {
+            background-image: url('g1.png'); /* Replace with actual image path */
+        }
+        .floating-item:nth-child(3) {
+            background-image: url('g2.png'); /* Replace with actual image path */
+        }
+        .floating-item:nth-child(4) {
+            background-image: url('g3.jpg'); /* Replace with actual image path */
+        }
+        .floating-item:nth-child(5) {
+            background-image: url('g4.jpg'); /* Replace with actual image path */
+        }
+        .floating-item:nth-child(6) {
+            background-image: url('g5.jpg'); /* Replace with actual image path */
+        }
+        .floating-item:nth-child(7) {
+            background-image: url('g6.jpg'); /* Replace with actual image path */
+        }
+        .floating-item:nth-child(8) {
+            background-image: url('g7.jpg'); /* Replace with actual image path */
+        }
+
+        /* Adjust size and spacing for smaller screens */
+        @media (max-width: 767px) {
+            .floating-item {
+                width: 50px;
+                height: 50px;
+                line-height: 50px;
+                font-size: 12px;
+            }
+        }
+        
+        main {
+            margin-top: 40px;
+        }
+
+        /* Section headings */
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+            font-weight: bold;
+            color: #333;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Styling for each card */
+        .card {
+            background-color: #f9f9f9;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            opacity: 0; /* Start hidden */
+            transform: scale(0.8); /* Start smaller */
+            animation: fadeIn 0.5s forwards; /* Fade-in animation */
+        }
+
+        /* Card hover effect */
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Keyframes for fade-in animation */
+        @keyframes fadeIn {
+            from {
+                opacity: 0; /* Start fully transparent */
+                transform: scale(0.8); /* Start smaller */
+            }
+            to {
+                opacity: 1; /* End fully opaque */
+                transform: scale(1); /* End at original size */
+            }
+        }
+
+        /* Explore more button */
+        .btn-primary {
+            background-color: #007bff;
+            border: none;
+            border-radius: 30px;
+            padding: 10px 20px;
+            font-size: 1rem;
+            transition: background-color 0.3s, box-shadow 0.3s;
+        }
+
+        /* Button hover effect */
+        .btn-primary:hover {
+            background-color: #0056b3;
+            box-shadow: 0 4px 12px rgba(0, 91, 187, 0.3);
+        }
+
+        /* Background for each section */
+        #gynecology {
+            background: linear-gradient(135deg, #ffe6e6, #ffb3b3);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            animation-delay: 0.2s;
+        }
+
+        #maternity-care {
+            background: linear-gradient(135deg, #e6ffe6, #b3ffb3);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            animation-delay: 0.4s;
+        }
+
+        #mental-health {
+            background: linear-gradient(135deg, #e6e6ff, #b3b3ff);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            animation-delay: 0.6s;
+        }
+
+        #nutrition {
+            background: linear-gradient(135deg, #fffbe6, #ffeab3);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            animation-delay: 0.8s;
+        }
+
+        #fitness {
+            background: linear-gradient(135deg, #e6f7ff, #b3e6ff);
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            animation-delay: 1s;
+        }
+
+        /* Adjust padding for smaller screens */
+        @media (max-width: 767px) {
+            h2 {
+                font-size: 1.5rem;
+            }
+
+            .card-body {
+                padding: 10px;
+            }
+
+            .btn-primary {
+                font-size: 0.8rem;
+                padding: 8px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="jumbotron text-center" style="background-image: linear-gradient(to bottom right, #38A2D7, #561139);">
+        <h1>Welcome to Women Health Services</h1>
+        <p style="color:white">Your go-to resource for women's health, including gynecology, maternity care, mental health, nutrition, fitness, and more.</p>
+    </header>
+
+    <!-- Floating Circle Links (aligned horizontally after the header) -->
+    <div class="floating-menu">
+        <a class="floating-item" href="rough1.html" style="color:Black">Home</a>
+        <a class="floating-item" href="#gynecology" style="color:white">Gynecology</a>
+        <a class="floating-item" href="#maternity-care" style="color:black">Maternity Care</a>
+        <a class="floating-item" href="per.html" style="color:white">Menstrual Health</a>
+        <a class="floating-item" href="hiv.html" style="color:black">HIV/AIDS</a>
+        <a class="floating-item" href="#mental-health" style="color:black">Mental Health</a>
+        <a class="floating-item" href="#nutrition" style="color:white">Nutrition</a>
+        <a class="floating-item" href="#fitness" style="color:black">Fitness</a>
+    </div>
+
+    <main class="container">
+        <!-- Gynecology Section -->
+        <section id="gynecology">
+            <h2>Gynecology</h2>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Routine Check-ups</h5>
+                    <p class="card-text">Routine gynecological check-ups are crucial for maintaining reproductive health. Regular visits to a gynecologist can help detect any potential issues early and ensure that you are up-to-date with screenings and preventive care.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Birth Control Options</h5>
+                    <p class="card-text">Explore various birth control options, including hormonal methods, barrier methods, and long-term solutions. Each option has its own set of pros and cons, so it's important to choose one that fits your lifestyle and needs.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Menopause Management</h5>
+                    <p class="card-text">Managing menopause can be challenging. Learn about common symptoms, effective treatments, and lifestyle changes that can help ease the transition.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Maternity Care Section -->
+        <section id="maternity-care">
+            <h2>Maternity Care</h2>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Stages of Pregnancy</h5>
+                    <p class="card-text">Understand the different stages of pregnancy and what to expect during each trimester. This section will provide you with important information on fetal development, prenatal care, and tips for a healthy pregnancy.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Postnatal Care</h5>
+                    <p class="card-text">Postnatal care is essential for new mothers. Learn about the physical and emotional changes that occur after childbirth, and discover resources for support during this time.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Breastfeeding Support</h5>
+                    <p class="card-text">Breastfeeding can be challenging, but it's important for both mother and baby. Find tips and support resources to help you along the way.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mental Health Section -->
+        <section id="mental-health">
+            <h2>Mental Health</h2>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Common Mental Health Issues</h5>
+                    <p class="card-text">Mental health is just as important as physical health. This section addresses common mental health issues faced by women, including anxiety and depression.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Benefits of Counseling</h5>
+                    <p class="card-text">Counseling can provide valuable support. Learn how to find a therapist and explore the benefits of group therapy sessions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nutrition Section -->
+        <section id="nutrition">
+            <h2>Nutrition</h2>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Balanced Diet Importance</h5>
+                    <p class="card-text">A balanced diet is crucial for maintaining health. Discover tips for healthy meal planning and the importance of nutrition in overall well-being.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Healthy Meal Plans</h5>
+                    <p class="card-text">Explore easy and healthy meal plans that fit your lifestyle and dietary needs.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fitness Section -->
+        <section id="fitness">
+            <h2>Fitness</h2>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Tailored Exercise Programs</h5>
+                    <p class="card-text">Find exercise programs tailored for women. Learn about the benefits of various fitness activities and how to get started.</p>
+                </div>
+            </div>
+            <div class="card mb-3">
+                <div class="card-body">
+                    <h5 class="card-title">Yoga Benefits</h5>
+                    <p class="card-text">Yoga is beneficial for both physical and mental health. Discover how to incorporate yoga into your routine.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Explore More Button -->
+        <div class="text-center">
+            <a href="explore.html" class="btn btn-primary">Explore More</a>
+        </div>
+    </main>
+
+    <footer class="text-center" style="margin-top: 20px; padding: 20px; background-color: #561139; color: white;">
+        <p>&copy; 2024 Women Health Services. All rights reserved.</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
